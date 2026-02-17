@@ -200,7 +200,7 @@ This is a **prototype / educational project**, not a certified safety product. M
 
 ---
 
-## Repository structure (suggested)
+## Repository structure
 
 ```
 .
@@ -213,4 +213,5 @@ This is a **prototype / educational project**, not a certified safety product. M
 ```
 
 ```
+
 
